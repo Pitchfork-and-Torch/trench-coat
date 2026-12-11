@@ -15,7 +15,7 @@ async function refresh() {
   }
   btn.disabled = !lastView.proxyOk;
   btn.textContent = lastView.proxyOk
-    ? "Use cloak SOCKS :" + (lastView.port || 1080)
+    ? "Use cloak SOCKS 127.0.0.1:" + (lastView.port || 1080)
     : "SOCKS waits until a cloak is up";
 }
 

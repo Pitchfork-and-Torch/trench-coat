@@ -8,6 +8,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
+VERSION = (ROOT / "VERSION").read_text(encoding="utf-8").strip()
 OUT = ROOT / "landing" / "assets" / "og-card.png"
 OUT_JPG = ROOT / "landing" / "assets" / "og.jpg"
 MKT = ROOT / "assets" / "marketing" / "og-card.png"
@@ -104,7 +105,7 @@ def main() -> None:
     x0, y0 = 56, 180
     draw.text((x0, y0), "THE SHADOWS ARE YOUR ALLY", fill=GOLD, font=f_tag)
     draw.text((x0, y0 + 42), "TRENCH COAT", fill=PARCHMENT, font=f_title)
-    draw.text((x0, y0 + 118), "v1.3.2  |  CIRCUIT DESK  |  COMPANION STATUS", fill=SAGE, font=f_sub)
+    draw.text((x0, y0 + 118), f"v{VERSION}  |  CIRCUIT DESK", fill=SAGE, font=f_sub)
     draw.text((x0, y0 + 168), "Legal-first multi-hop privacy cloak", fill=PARCHMENT, font=f_body)
     draw.text(
         (x0, y0 + 204),

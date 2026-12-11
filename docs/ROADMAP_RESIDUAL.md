@@ -1,6 +1,6 @@
 # Residual roadmap - Iron Collar and packaging
 
-*What is still open after Companion status **v1.3.2**. Honest scope for operators and auditors.*
+*What is still open. Cloak behavior last changed in Companion status **v1.3.2**. Public release **v1.3.4** only refreshes cards and copy.*
 
 ## Done in 1.0 (do not re-list as gaps)
 

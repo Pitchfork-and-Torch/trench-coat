@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.3.4 - Card honesty (2026-12-10)
+
+The social card and the landing how-the-cloak diagram now show the same version as the package. Cloak behavior is unchanged.
+
+- The Open Graph card and sitemap no longer stay on 1.3.2.
+- The landing diagram uses the current how-the-cloak graphic. The older Velvet Collar 1.1 subtitle is replaced.
+- The companion popup names the local SOCKS port without a stray space.
+- The landing install example labels Windows and Linux/macOS activate commands separately.
+- Removed the safedepositbox.org link from the public summary. That site returns HTTP 410.
+
 ## 1.3.3 - Card refresh (2026-10-11)
 
 Public version stamps and the how-the-cloak-works infographic print 1.3.3.

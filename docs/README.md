@@ -1,6 +1,6 @@
 # Trench Coat documentation
 
-**Legal-first Tor-aware multi-hop privacy cloak** · AGPL-3.0-or-later · v1.3.3 Circuit Desk · [Landing](https://trenchcoat.jonbailey.xyz/)
+**Legal-first Tor-aware multi-hop privacy cloak** · AGPL-3.0-or-later · v1.3.4 Circuit Desk · [Landing](https://trenchcoat.jonbailey.xyz/)
 
 ## Start here (non-experts)
 

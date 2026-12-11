@@ -1,4 +1,4 @@
-﻿```
+```
         .--.
        |o_o |      ::  T R E N C H   C O A T  ::
        |:_/ |
@@ -15,7 +15,7 @@
 [![live](https://img.shields.io/badge/live-trenchcoat.jonbailey.xyz-c9a227?style=for-the-badge&labelColor=0a0b14)](https://trenchcoat.jonbailey.xyz/)
 [![license](https://img.shields.io/badge/license-AGPL--3.0-c9a227?style=for-the-badge&labelColor=0a0b14)](LICENSE)
 [![python](https://img.shields.io/badge/python-3.11+-6b8f7a?style=for-the-badge&labelColor=0a0b14)](https://python.org)
-[![status](https://img.shields.io/badge/status-1.3.3%20Circuit%20Desk-6b8f7a?style=for-the-badge&labelColor=0a0b14)](#development-roadmap)
+[![status](https://img.shields.io/badge/status-1.3.4%20Circuit%20Desk-6b8f7a?style=for-the-badge&labelColor=0a0b14)](#development-roadmap)
 [![opsec](https://img.shields.io/badge/opsec-legal--first-c9a227?style=for-the-badge&labelColor=0a0b14)](#legal-notice)
 [![landing](https://img.shields.io/badge/site-trenchcoat.jonbailey.xyz-6b8f7a?style=for-the-badge&labelColor=0a0b14)](https://trenchcoat.jonbailey.xyz/)
 
@@ -23,7 +23,7 @@
   <img src="assets/marketing/trench-coat-hero-velvet.jpg" alt="Trench Coat - film-noir watercolor privacy cloak in the rain" width="900"/>
 </p>
 
-<p align="center"><em>THE SHADOWS ARE YOUR ALLY | v1.3.3 Circuit Desk</em></p>
+<p align="center"><em>THE SHADOWS ARE YOUR ALLY | v1.3.4 Circuit Desk</em></p>
 
 **Trench Coat** is a **legal-first, Tor-aware privacy cloak**: a desktop CLI plus Command Nexus that runs a **local SOCKS5 entry** and **chains hops you already run** (typically Tor, plus SOCKS5/HTTP proxies or a VPN's local SOCKS port). Defaults are **fail-closed**. Use is **within the law**.
 
@@ -242,6 +242,8 @@ Report vulnerabilities privately - [SECURITY.md](SECURITY.md).
 | **7.3** | Hop Receipt | `trench receipt --json` (no secrets) - **v1.3.0** |
 | **7.3.1** | Status Honesty | Pid fingerprint Disengage + hop probe CONNECT-refused is DEGRADED - **v1.3.1** |
 | **7.3.2** | Companion status | Extension popup matches `/api/status`. Pending, stale, and down hops are not Cloaked - **v1.3.2** |
+| **7.3.3** | Card refresh | Public stamps and the how-the-cloak infographic print 1.3.3 - **v1.3.3** |
+| **7.3.4** | Card honesty | Social card and landing diagram match the package version - **v1.3.4** |
 
 Full plan: [`docs/DEVELOPMENT_PLAN.md`](docs/DEVELOPMENT_PLAN.md) · residual: [`docs/ROADMAP_RESIDUAL.md`](docs/ROADMAP_RESIDUAL.md)
 

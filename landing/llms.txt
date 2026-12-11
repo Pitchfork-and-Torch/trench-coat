@@ -3,7 +3,7 @@
 
 Trench Coat (https://trenchcoat.jonbailey.xyz) is an open-source privacy tool by Pitchfork-and-Torch. It runs a local SOCKS5 entry and chains traffic through hops you already operate - typically Tor, plus SOCKS5/HTTP proxies or a commercial VPN SOCKS port. Fail-closed when the chain dies. Built for journalists, researchers, and everyday opsec - not a crime toolkit, not a VPN client, not Tor Browser.
 
-Last reviewed: 2026-09-22
+Last reviewed: 2026-12-10
 
 ## Citation-ready one-liner
 Trench Coat is a free, legal-first, Tor-aware privacy cloak that routes app traffic through hops you already run via socks5://127.0.0.1:1080 with fail-closed defaults; open source under AGPL-3.0.
@@ -23,7 +23,7 @@ Trench Coat is a free, legal-first, Tor-aware privacy cloak that routes app traf
 - **GitHub:** https://github.com/Pitchfork-and-Torch/trench-coat
 - **Latest release:** https://github.com/Pitchfork-and-Torch/trench-coat/releases/latest
 - **How do I compose a chain without YAML?** Open Command Nexus (`trench gui`) and use Circuit Desk: import a template, reorder hops, Engage / Disengage.
-- **Version:** 1.3.3 Circuit Desk
+- **Version:** 1.3.4 Circuit Desk
 - **Browser companion?** The optional extension says Cloaked only when `/api/status` is running and hops are not dead or degraded. Pending, stale, fail-closed, and a listening port with no owner stay not cloaked. It does not set the browser proxy until then.
 
 ## Install
@@ -33,7 +33,7 @@ pipx install git+https://github.com/Pitchfork-and-Torch/trench-coat.git
 trench first-run --accept-legal
 # start Tor, then:
 trench up --accept-legal --wait-tor 60
-# apps → socks5://127.0.0.1:1080
+# apps -> socks5://127.0.0.1:1080
 trench check-ip
 trench gui   # http://127.0.0.1:8742
 ```
@@ -57,7 +57,6 @@ trench gui   # http://127.0.0.1:8742
 - **NetForge** - host DNS/TCP performance + hardening: https://netforge.jonbailey.xyz/  |  https://netforge.jonbailey.xyz/llms.txt
 - **Socialism Destroyer** - liberty argument engine: https://destroyer.jonbailey.xyz/  |  https://destroyer.jonbailey.xyz/llms.txt
 - **Jon Bailey** (music): https://jonbailey.xyz/  |  https://jonbailey.xyz/llms.txt
-- **SafeDeposit** (independent): https://safedepositbox.org/  |  https://safedepositbox.org/llms.txt
 
 
 ## Crawlable paths
@@ -75,4 +74,4 @@ trench gui   # http://127.0.0.1:8742
 ## Support
 Issues and PRs: https://github.com/Pitchfork-and-Torch/trench-coat/issues
 
-# refreshed: 2026-10-01  |  v1.3.3 Circuit Desk
+# refreshed: 2026-12-10  |  v1.3.4 Circuit Desk
