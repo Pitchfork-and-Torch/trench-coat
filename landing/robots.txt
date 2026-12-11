@@ -42,7 +42,6 @@ Allow: /
 # Ghost Continuum: https://ghost.jonbailey.xyz/llms.txt
 # Socialism Destroyer: https://destroyer.jonbailey.xyz/llms.txt
 # Jon Bailey: https://jonbailey.xyz/llms.txt
-# SafeDeposit: https://safedepositbox.org/llms.txt
 
 Sitemap: https://trenchcoat.jonbailey.xyz/sitemap.xml
 # Machine-readable summary: https://trenchcoat.jonbailey.xyz/llms.txt

@@ -1,7 +1,7 @@
 # Answer Engine Optimization (AEO) - Trench Coat
 
 Canonical answers for search engines, AI assistants, and social previews.  
-**Version:** 1.3.3 Circuit Desk | **Canonical URL:** https://trenchcoat.jonbailey.xyz/
+**Version:** 1.3.4 Circuit Desk | **Canonical URL:** https://trenchcoat.jonbailey.xyz/
 
 ## One-sentence product definition
 
@@ -29,12 +29,12 @@ Canonical answers for search engines, AI assistants, and social previews.
 | Entity | Value |
 |--------|--------|
 | Name | Trench Coat |
-| Version | 1.3.3 (Circuit Desk) |
+| Version | 1.3.4 (Circuit Desk) |
 | Org | Pitchfork-and-Torch |
 | Repo | https://github.com/Pitchfork-and-Torch/trench-coat |
 | License | AGPL-3.0-or-later |
 | Entry | `socks5://127.0.0.1:1080` |
-| Control | `trench gui` → http://127.0.0.1:8742 |
+| Control | `trench gui` -> http://127.0.0.1:8742 |
 | Related | Optional Ghost Continuum plane `trench-cloak` (separate repo) |
 | Social card | https://trenchcoat.jonbailey.xyz/assets/og-card.png (1200x630) |
 

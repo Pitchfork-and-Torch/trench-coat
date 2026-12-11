@@ -57,6 +57,16 @@
 - [ ] Signed WFP callout / kernel divert driver (still requires external signing pipeline)  
 - [ ] External third-party audit **engagement** (process ready; firm TBD)  
 
+## Phase 7.3.4 - Card honesty -> **v1.3.4**
+
+- [x] Social card, sitemap, and landing how-the-cloak diagram match the package version
+- [x] **Shipped as v1.3.4** (Card honesty)
+
+## Phase 7.3.3 - Card refresh -> **v1.3.3**
+
+- [x] Public version stamps and how-the-cloak infographic print 1.3.3
+- [x] **Shipped as v1.3.3** (Card refresh)
+
 ## Phase 7.3.2 - Companion status -> **v1.3.2**
 
 - [x] Extension popup matches `/api/status` (pending, stale, fail-closed, dead, degraded are not Cloaked)

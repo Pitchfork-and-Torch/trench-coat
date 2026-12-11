@@ -8,6 +8,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
+VERSION = (ROOT / "VERSION").read_text(encoding="utf-8").strip()
 W, H = 1600, 1100
 
 # Velvet Collar palette
@@ -133,7 +134,7 @@ def main() -> None:
     step_n = font(20, bold=True)
 
     text_center(d, (W // 2, 48), "HOW THE CLOAK WORKS", title, PARCHMENT)
-    text_center(d, (W // 2, 96), "THE SHADOWS ARE YOUR ALLY  |  v1.3.3 CIRCUIT DESK", sub, GOLD)
+    text_center(d, (W // 2, 96), f"THE SHADOWS ARE YOUR ALLY  |  v{VERSION} CIRCUIT DESK", sub, GOLD)
     text_center(
         d,
         (W // 2, 130),
@@ -256,8 +257,12 @@ def main() -> None:
     outs = [
         ROOT / "landing" / "assets" / "trench-coat-infographic.png",
         ROOT / "landing" / "assets" / "trench-coat-infographic.jpg",
+        ROOT / "landing" / "assets" / "how-cloak-works-velvet.png",
+        ROOT / "landing" / "assets" / "how-cloak-works-velvet.jpg",
         ROOT / "assets" / "screenshots" / "trench-coat-infographic.png",
         ROOT / "assets" / "marketing" / "TRENCH-COAT-INFOGRAPHIC.png",
+        ROOT / "assets" / "marketing" / "how-cloak-works-velvet.png",
+        ROOT / "assets" / "marketing" / "how-cloak-works-velvet.jpg",
         ROOT / "assets" / "masters" / "velvet-collar-v1.1" / "how-cloak-works-infographic.png",
     ]
     for out in outs:

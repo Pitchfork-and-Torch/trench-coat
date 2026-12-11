@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 def test_pyproject_version_matches_package() -> None:
     data = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))
     assert data["project"]["version"] == __version__
-    assert __version__ == "1.3.3"
+    assert __version__ == "1.3.4"
     assert "CIRCUIT" in __codename__.upper()
 
 
@@ -47,3 +47,12 @@ def test_public_copy_stamps_match_package() -> None:
     assert __version__ in llms
     plain = (ROOT / "landing" / "VERSION").read_text(encoding="utf-8").strip()
     assert plain == __version__
+    root_stamp = (ROOT / "VERSION").read_text(encoding="utf-8").strip()
+    assert root_stamp == __version__
+    sitemap = (ROOT / "landing" / "sitemap.xml").read_text(encoding="utf-8")
+    assert __version__ in sitemap
+    assert "v=1.3.2" not in sitemap
+    for name in ("render_og_card.py", "render_infographic.py"):
+        script = (ROOT / "scripts" / name).read_text(encoding="utf-8")
+        assert "VERSION" in script
+        assert __version__ not in script
